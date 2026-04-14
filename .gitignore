@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output artifacts
+output/
+graphify-out/
+hypergraphrag.log
+local-export/
+
+# Paper source (large binary + generated)
+paper-source/pdfs/
+paper-source/fulltext_contexts.json
+
+# Local tooling
+.claude/
+.nfs*
+
+# OS
+.DS_Store
